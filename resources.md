@@ -6,7 +6,7 @@ permalink: /resources/
 You will be able to download the external materials and exam questions here. 
 <!-- <b>🔔 <a href="https://forms.gle/A3ZpHd3sB4ErSMA79" target="_blank">Subscribe</a> to our newsletter for the latest updates on LLMs!</b> -->
 
-{% include image.html url="/_images/bookcover.jpg" width=175 align="right" %}
+{% include image.html url="/_images/bookcover.jpg" width=175 align="right" href="https://amzn.in/d/0fwRCxdj" %}
 
 ## Exam Questions
 
@@ -16,7 +16,7 @@ You will be able to download the external materials and exam questions here.
 * [Quiz 4 Question Paper](static_files/exams/Quiz4.pdf) ([Solutions](static_files/exams/Quiz4Solutions.pdf))
   
 ## Textbook
-* <a href="https://www.amazon.in/dp/936386474X/" target="_blank">Introduction to Large Language Models</a>, Tanmoy Chakraborty
+* <a href="https://amzn.in/d/0fwRCxdj" target="_blank">Introduction to Large Language Models</a>, Tanmoy Chakraborty
   
 ## Reference Books
 
