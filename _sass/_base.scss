@@ -335,7 +335,7 @@ a.tosu {
 
     .date-spliter {}
 
-    @media all and (max-width: 767px) {
+    @media all and (max-width: 767px), all and (max-device-width: 767px) {
         .table-header {
             display: none;
         }
@@ -650,7 +650,7 @@ a.playlist-title:hover {
   font-weight: bold;
 }
 
-@media screen and (max-width: 600px) {
+@media screen and (max-width: 600px), screen and (max-device-width: 600px) {
   .playlist-item {
     flex-wrap: wrap;
   }
@@ -698,7 +698,7 @@ a.playlist-title:hover {
   white-space: nowrap;
 }
 
-@media screen and (max-width: 600px) {
+@media screen and (max-width: 600px), screen and (max-device-width: 600px) {
   .schedule-links {
     white-space: normal;
   }

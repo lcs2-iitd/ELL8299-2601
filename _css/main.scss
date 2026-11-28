@@ -43,7 +43,7 @@ $on-laptop:        950px;
 //     }
 // }
 @mixin media-query($device) {
-    @media screen and (max-width: $device) {
+    @media screen and (max-width: $device), screen and (max-device-width: $device) {
         @content;
     }
 }

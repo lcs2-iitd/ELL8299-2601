@@ -17,6 +17,23 @@
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    // lcs2.in/llm2601 shows this site inside a masked-forwarding frame that has no
+    // viewport tag, so phones lay the frame out ~980px wide and shrink it. When that
+    // happens, zoom the page back up so the phone layout renders at its real size.
+    (function () {
+      function fit() {
+        var root = document.documentElement;
+        root.style.zoom = "";
+        var w = window.innerWidth, s = window.screen.width;
+        if (window.self !== window.top && s <= 600 && w > s * 1.2) {
+          root.style.zoom = w / s;
+        }
+      }
+      fit();
+      window.addEventListener("orientationchange", function () { setTimeout(fit, 300); });
+    })();
+  </script>
   <!-- Site is embedded in an iframe; open all links in a new tab -->
   <base target="_blank">
   <!-- Discourage caching of pages viewed inside the iframe -->
