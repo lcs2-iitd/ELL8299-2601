@@ -25,7 +25,7 @@ layout: default
     {% for lecture in site.lectures %}
     {% capture row %}{{ lecture.date | date: "%Y-%m-%dT%H:%M" }}@@<tr data-date="{{ lecture.date | date: '%Y-%m-%d' }}">
         <td class="schedule-date">{{ lecture.format_date }}</td>
-        <td><span class="schedule-type">Lecture</span> {{ lecture.title }}</td>
+        <td><div class="schedule-event"><span class="schedule-type">Lecture</span><span class="schedule-title">{{ lecture.title }}</span></div></td>
         <td class="schedule-links">{% include lecture_links.html lecture=lecture %}</td>
     </tr>{% endcapture %}
     {% assign rows = rows | push: row %}
@@ -34,7 +34,7 @@ layout: default
     {% for event in site.data.schedule.events %}
     {% capture row %}{{ event.date }}T23:59@@<tr data-date="{{ event.date }}">
         <td class="schedule-date">{{ event.date | date: "%B %d, %Y" }}</td>
-        <td><span class="schedule-type schedule-type-event">{{ event.type }}</span> {% if event.url %}<a href="{{ event.url | prepend: site.baseurl }}">{{ event.title }}</a>{% else %}{{ event.title }}{% endif %}</td>
+        <td><div class="schedule-event"><span class="schedule-type schedule-type-event">{{ event.type }}</span><span class="schedule-title">{% if event.url %}<a href="{{ event.url | prepend: site.baseurl }}">{{ event.title }}</a>{% else %}{{ event.title }}{% endif %}</span></div></td>
         <td class="schedule-links"></td>
     </tr>{% endcapture %}
     {% assign rows = rows | push: row %}
@@ -70,8 +70,9 @@ layout: default
                 var badge = document.createElement("span");
                 badge.className = "schedule-badge";
                 badge.appendChild(document.createTextNode("Upcoming"));
-                rows[i].cells[1].appendChild(document.createTextNode(" "));
-                rows[i].cells[1].appendChild(badge);
+                var title = rows[i].querySelector(".schedule-title");
+                title.appendChild(document.createTextNode(" "));
+                title.appendChild(badge);
             }
         }
     })();

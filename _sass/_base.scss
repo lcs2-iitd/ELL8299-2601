@@ -740,8 +740,15 @@ a.playlist-title:hover {
   }
 }
 
+// Label and title sit side by side, so a long title wraps under itself
+// instead of under the label.
+.schedule-event {
+  display: flex;
+  align-items: baseline;
+}
+
 .schedule-type {
-  display: inline-block;
+  flex: 0 0 auto;
   min-width: 62px;
   margin-right: 6px;
   color: #888;
