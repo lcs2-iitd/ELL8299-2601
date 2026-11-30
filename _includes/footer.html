@@ -9,6 +9,7 @@
 
          <p class="text">
 {{ site.address | newline_to_br  }}
+         </p>
       </div>
 
       <div class="footer-col  footer-col-2">
@@ -54,6 +55,7 @@
 
 
        
+  <li class="visitor-count">Visitor: <span id="visitor-count">&hellip;</span></li>
         </ul>
       </div>
     </div>
@@ -61,3 +63,19 @@
   </div>
 
 </footer>
+
+<script>
+  // Site-wide visit counter. GitHub Pages cannot count visits itself, so the number is
+  // kept by the free Abacus counter service; each page load on the live site adds one.
+  // START is added to the stored count so the display began at 691.
+  (function () {
+    var START = 690;
+    var el = document.getElementById("visitor-count");
+    var local = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+    var url = "https://abacus.jasoncameron.dev/" + (local ? "get" : "hit") + "/lcs2-iitd/ELL8299-2601";
+    fetch(url)
+      .then(function (r) { return r.ok ? r.json() : { value: 0 }; })
+      .then(function (d) { el.textContent = START + (d.value || 0); })
+      .catch(function () { el.parentNode.style.display = "none"; });
+  })();
+</script>
