@@ -14,7 +14,12 @@ You will be able to download the external materials and exam questions here.
 * [Quiz 2 Question Paper](static_files/exams/Quiz2.pdf) ([Solutions](static_files/exams/Quiz2Solutions.pdf))
 * [Quiz 3 Question Paper](static_files/exams/Quiz3.pdf) ([Solutions](static_files/exams/Quiz3Solutions.pdf))
 * [Quiz 4 Question Paper](static_files/exams/Quiz4.pdf) ([Solutions](static_files/exams/Quiz4Solutions.pdf))
+* [Mid-Semester Exam Question Paper]({{ site.baseurl }}/static_files/exams/Midsem_Trustworthy_LLMs_2026.pdf) ([Answer Key]({{ site.baseurl }}/static_files/exams/Midsem_Trustworthy_LLMs_2026_answer_key.pdf))
+* [End-Semester Exam Question Paper]({{ site.baseurl }}/static_files/exams/Endsem_Trustworthy_LLMs_2026.pdf) ([Answer Key]({{ site.baseurl }}/static_files/exams/Endsem_Trustworthy_LLMs_2026_answer_key.pdf))
   
+## Course Project
+* [Project Problem Statements and Instructions]({{ site.baseurl }}/static_files/pdfs/PROJECTS-Trustworthy_LLMs.pdf) (see also the [Project page]({{ site.baseurl }}/project/))
+
 ## Textbook
 * <a href="https://amzn.in/d/0fwRCxdj" target="_blank">Introduction to Large Language Models</a>, Tanmoy Chakraborty
   

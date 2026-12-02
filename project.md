@@ -6,6 +6,8 @@ permalink: /project/
 
 The course project is exploratory research done in **groups of up to 2** and carries **25%** of the course grade, the largest single component. Four problem statements were floated, each with a consulting TA; groups could also propose their own topic with the instructors' approval.
 
+The full problem statements and instructions are in the [project document (PDF)]({{ site.baseurl }}/static_files/pdfs/PROJECTS-Trustworthy_LLMs.pdf); a summary follows.
+
 - **Submission deadline:** November 29, 2026, by midnight.
 - **Presentations:** November 30, 2026, 9 AM to 2 PM. Slots have been emailed to the groups.
 - **Submission:** a GitHub repository with the complete source code, and a report in the [ACL format](https://www.overleaf.com/latex/templates/association-for-computational-linguistics-acl-conference/jvxskxpnznfj).
